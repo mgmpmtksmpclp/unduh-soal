@@ -40,7 +40,7 @@
                     </div>
                     
                     <button onclick="checkNPSN()" id="btnCheck" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl transition-all shadow-lg shadow-blue-200 flex items-center justify-center">
-                        <span id="btnText">Lihat Data Akun</span>
+                        <span id="btnText">Lihat Tautan Soal</span>
                         <div id="btnLoader" class="hidden animate-spin rounded-full h-5 w-5 border-2 border-white border-t-transparent ml-2"></div>
                     </button>
                 </div>
@@ -137,7 +137,7 @@
                 );
 
                 btnLoader.classList.add('hidden');
-                btnText.innerText = 'Lihat Data Akun';
+                btnText.innerText = 'Lihat Tautan Soal';
 
                 if (school) {
                     const tautanVal = school.Tautan || school.TAUTAN || "";
